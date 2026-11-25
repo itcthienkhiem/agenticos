@@ -10,6 +10,7 @@ import tr from "./tr.json";
 import fr from "./fr.json";
 import nl from "./nl.json";
 import pt from "./pt.json";
+import vi from "./vi.json";
 
 /**
  * That the catalog holds copy, and only copy.
@@ -163,6 +164,7 @@ describe.each([
   ["fr.json", fr],
   ["nl.json", nl],
   ["pt.json", pt],
+  ["vi.json", vi],
 ])("%s", (_name, catalog) => {
   const all = entries(catalog);
 
@@ -357,6 +359,7 @@ it("French preserves the arguments, rich-text links and selector values supplied
 it.each([
   ["Dutch", nl],
   ["Portuguese", pt],
+  ["Vietnamese", vi],
 ])(
   "%s preserves the arguments, rich-text links and selector values supplied by callers",
   (_language, catalog) => {

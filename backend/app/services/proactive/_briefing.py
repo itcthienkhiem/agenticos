@@ -28,6 +28,7 @@ HEADING = {
     "fr": "{count} nouveautés de vos veilles :",
     "nl": "Nieuwe bevindingen van je bewakingen ({count}):",
     "pt": "{count} novas descobertas dos seus monitoramentos:",
+    "vi": "{count} phát hiện mới từ các mục bạn theo dõi:",
 }
 MORE = {
     "en": "…and {count} more.",
@@ -37,6 +38,7 @@ MORE = {
     "fr": "…et {count} de plus.",
     "nl": "…en nog {count}.",
     "pt": "…e mais {count}.",
+    "vi": "…và {count} mục nữa.",
 }
 OPEN = {
     "en": "All of it in your inbox: {url}",
@@ -46,6 +48,7 @@ OPEN = {
     "fr": "Tout est dans votre boîte de réception : {url}",
     "nl": "Alles staat in je inbox: {url}",
     "pt": "Tudo na sua inbox: {url}",
+    "vi": "Xem tất cả trong hộp thư đến của bạn: {url}",
 }
 
 

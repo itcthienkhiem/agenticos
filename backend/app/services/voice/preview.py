@@ -45,6 +45,7 @@ PREVIEW_LINES: dict[PreviewLocale, str] = {
     "fr": "Bonjour, voici ma voix. Posez-moi une question, je vous répondrai à voix haute.",
     "nl": "Hallo, zo klinkt mijn stem. Vraag me gerust iets, dan antwoord ik hardop.",
     "pt": "Olá, esta é a minha voz. Pergunte-me qualquer coisa e eu responderei em voz alta.",
+    "vi": "Xin chào, đây là giọng của tôi. Bạn cứ hỏi, tôi sẽ trả lời thành tiếng.",
 }
 
 CACHE_SECONDS = 7 * 24 * 3600

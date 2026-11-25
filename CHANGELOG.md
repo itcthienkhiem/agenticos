@@ -19,6 +19,10 @@ Two things are versioned separately from this file and worth knowing about:
 
 ## [Unreleased]
 
+### Added
+
+- Choose Tiếng Việt in the console. Navigation, sign-in and the shared interface are translated; other screens still show English.
+
 ## [1.93.0] - 2026-11-24
 
 ### Added

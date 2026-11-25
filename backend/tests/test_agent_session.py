@@ -4248,6 +4248,7 @@ class TestStarterSetupReply:
             ("fr", "Bonjour"),
             ("nl", "Hallo"),
             ("pt", "Olá"),
+            ("vi", "Xin chào"),
             ("es", "Hi"),
         ],
     )

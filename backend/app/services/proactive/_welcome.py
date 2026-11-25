@@ -64,6 +64,10 @@ GREETING = {
         "Bem-vindo à {organization}! Sou {bot}, o assistente de IA daqui. Pergunte o que "
         "quiser neste chat — ou abra o console: {url}"
     ),
+    "vi": (
+        "Chào mừng bạn đến với {organization}! Tôi là {bot}, trợ lý AI ở đây. Bạn cứ hỏi ngay "
+        "trong cuộc trò chuyện này, hoặc mở console: {url}"
+    ),
 }
 
 PLATFORMS = ("slack", "mattermost", "teams")
