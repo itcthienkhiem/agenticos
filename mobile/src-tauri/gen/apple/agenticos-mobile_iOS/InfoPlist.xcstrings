@@ -27,6 +27,12 @@
             "state": "translated",
             "value": "Aprobaciones"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phê duyệt"
+          }
         }
       }
     },
@@ -55,6 +61,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Llamar a un agente"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gọi một agent"
           }
         }
       }
@@ -85,6 +97,12 @@
             "state": "translated",
             "value": "Dictar"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc chính tả"
+          }
         }
       }
     },
@@ -113,6 +131,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Para escanear el código de vinculación de tu consola y hacer una foto para un mensaje."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Để quét mã ghép nối mà console hiển thị, và để chụp ảnh gửi kèm tin nhắn."
           }
         }
       }
@@ -143,6 +167,12 @@
             "state": "translated",
             "value": "Para desbloquear AgenticOS."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Để mở khóa AgenticOS."
+          }
         }
       }
     },
@@ -172,6 +202,12 @@
             "state": "translated",
             "value": "Para ofrecerte la foto que acabas de hacer al abrir un chat."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Để gợi ý ảnh bạn vừa chụp khi mở một cuộc trò chuyện."
+          }
         }
       }
     },
@@ -200,6 +236,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chat nuevo"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trò chuyện mới"
           }
         }
       }

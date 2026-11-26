@@ -1,0 +1,47 @@
+<resources>
+    <string name="shortcut_call">Cuộc gọi thoại</string>
+    <string name="shortcut_call_long">Gọi agent của bạn</string>
+    <string name="shortcut_dictate">Đọc chính tả</string>
+    <string name="shortcut_dictate_long">Đọc để soạn tin nhắn</string>
+    <string name="shortcut_chat">Trò chuyện</string>
+    <string name="shortcut_chat_long">Mở trò chuyện</string>
+    <string name="shortcut_approvals">Phê duyệt</string>
+    <string name="shortcut_approvals_long">Phê duyệt đang chờ bạn</string>
+    <string name="tile_ask">Hỏi AgenticOS</string>
+    <string name="widget_description">Những gì đang chờ bạn và những gì đang chạy</string>
+    <string name="widget_never">Mở AgenticOS</string>
+    <string name="widget_approvals_preview">đang chờ bạn</string>
+    <string name="widget_running_preview">đang chạy</string>
+    <plurals name="widget_approvals">
+        <item quantity="other">đang chờ bạn</item>
+    </plurals>
+    <plurals name="widget_running">
+        <item quantity="other">đang chạy</item>
+    </plurals>
+    <string name="managed_server_url">Địa chỉ máy chủ</string>
+    <string name="managed_server_url_hint">Máy chủ AgenticOS mà ứng dụng kết nối tới.</string>
+    <string name="managed_server_locked">Chỉ máy chủ này</string>
+    <string name="managed_biometric_lock">Khóa sinh trắc học</string>
+    <string-array name="managed_lock_entries">
+        <item>Tùy người dùng</item>
+        <item>Luôn bật</item>
+        <item>Luôn tắt</item>
+    </string-array>
+    <string name="attach_title">Thêm vào tin nhắn</string>
+    <string name="attach_camera">Máy ảnh</string>
+    <string name="attach_photos">Ảnh</string>
+    <string name="attach_files">Tệp</string>
+    <string name="attach_add">Thêm</string>
+    <string name="attach_photo">Ảnh</string>
+    <string name="attach_allow_recent">Hiện ảnh gần đây của bạn ở đây</string>
+    <string name="attach_offer">Thêm ảnh bạn vừa chụp?</string>
+    <string name="attach_offer_dismiss">Để sau</string>
+    <plurals name="attach_add_n">
+        <item quantity="other">Thêm %d ảnh</item>
+    </plurals>
+    <string name="push_channel">Thông báo</string>
+    <string name="widget_budget_left">budget còn lại</string>
+    <string name="widget_pinned_name">Agent đã ghim</string>
+    <string name="widget_pinned_description">Bắt đầu trò chuyện với agent bạn đã ghim</string>
+    <string name="widget_pinned_empty">Ghim một agent trong AgenticOS để thấy ở đây</string>
+</resources>
