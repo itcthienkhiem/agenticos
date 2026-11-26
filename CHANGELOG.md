@@ -21,7 +21,7 @@ Two things are versioned separately from this file and worth knowing about:
 
 ### Added
 
-- Choose Tiếng Việt in the console. Navigation, sign-in and the shared interface are translated; other screens still show English.
+- Choose Tiếng Việt in the console. The console and the industry agent templates are translated.
 
 ## [1.93.0] - 2026-11-24
 
