@@ -29,6 +29,10 @@ DOCS = REPO_ROOT / "docs"
 DEFAULT_LOCALE = "en"
 LOCALES = ("pl", "de", "es")
 
+# Locales the site builds with English fallback: a page may have a translation, and
+# one that exists is a translation rather than an English page, but none is owed.
+PARTIAL_LOCALES = ("vi",)
+
 FINGERPRINT_KEY = "source_sha"
 FINGERPRINT_LENGTH = 12
 
@@ -82,7 +86,7 @@ _TARGET = re.compile(
 def locale_of(page: Path) -> str | None:
     """The locale a file is written in, or None when it is the English source."""
     match = _SUFFIX.search(page.name)
-    if match is None or match.group("locale") not in LOCALES:
+    if match is None or match.group("locale") not in (*LOCALES, *PARTIAL_LOCALES):
         return None
     return match.group("locale")
 

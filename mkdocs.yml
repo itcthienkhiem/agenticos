@@ -221,6 +221,26 @@ plugins:
             Use cases: Casos de uso
             Comparisons: Comparaciones
             Release Notes: Notas de la versión
+        - locale: vi
+          name: Tiếng Việt
+          build: true
+          site_description: Nền tảng agent AI mã nguồn mở, tự lưu trữ, cho các đồng nghiệp AI trong công ty bạn.
+          nav_translations:
+            Features: Tính năng
+            Learn: Học
+            Get started: Bắt đầu
+            Build the agent: Xây dựng agent
+            Put it in front of people: Đưa tới người dùng
+            Keep it under control: Kiểm soát
+            How-to - recipes: Hướng dẫn thực hành
+            Reference: Tham khảo
+            Resources: Tài nguyên
+            Development - contributing: Phát triển - đóng góp
+            Extending the platform: Mở rộng nền tảng
+            About: Giới thiệu
+            Use cases: Tình huống sử dụng
+            Comparisons: So sánh
+            Release Notes: Ghi chú phát hành
   - search
   # Screenshots of the console are the only thing on this site a reader cannot
   # zoom into, and they carry small text - a model picker, a budget field. This

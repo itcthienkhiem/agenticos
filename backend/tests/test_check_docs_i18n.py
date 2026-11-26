@@ -437,7 +437,7 @@ def test_the_guard_asks_about_every_locale_the_site_builds() -> None:
         if isinstance(plugin, dict) and "i18n" in plugin
     )
     built = {language["locale"] for language in i18n["languages"]}
-    assert built == {docs_i18n.DEFAULT_LOCALE, *docs_i18n.LOCALES}
+    assert built == {docs_i18n.DEFAULT_LOCALE, *docs_i18n.LOCALES, *docs_i18n.PARTIAL_LOCALES}
 
 
 def test_published_documentation_links_follow_the_readme_locale(docs: Path) -> None:
