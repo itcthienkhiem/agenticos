@@ -4,6 +4,7 @@ export const TRANSLATIONS = {
     de: "Workspace-Update erneut anwenden",
     tr: "Çalışma alanı güncellemesini yeniden uygula",
     pt: "Reaplicar atualização do workspace",
+    nl: "Workspace-update opnieuw toepassen",
     vi: "Áp dụng lại bản cập nhật workspace",
   },
   "The desktop app and local workspaces update separately. Updating saves a backup, then restarts the workspace.":
@@ -12,6 +13,7 @@ export const TRANSLATIONS = {
       de: "Desktop-App und lokale Workspaces werden separat aktualisiert. Das Update sichert die Daten und startet den Workspace neu.",
       tr: "Masaüstü uygulaması ve yerel çalışma alanları ayrı güncellenir. Güncelleme bir yedek kaydeder, ardından çalışma alanını yeniden başlatır.",
       pt: "O aplicativo desktop e os workspaces locais são atualizados separadamente. A atualização salva um backup e depois reinicia o workspace.",
+      nl: "De desktop-app en lokale workspaces worden apart bijgewerkt. Een update maakt eerst een back-up en herstart daarna de workspace.",
       vi: "Ứng dụng máy tính và workspace cục bộ được cập nhật riêng. Khi cập nhật, hệ thống lưu một bản sao lưu rồi khởi động lại workspace.",
     },
   "Desktop app": {
@@ -19,6 +21,7 @@ export const TRANSLATIONS = {
     de: "Desktop-App",
     tr: "Masaüstü uygulaması",
     pt: "Aplicativo Desktop",
+    nl: "Desktop-app",
     vi: "Ứng dụng máy tính",
   },
   "Update target": {
@@ -26,6 +29,7 @@ export const TRANSLATIONS = {
     de: "Zielversion",
     tr: "Hedef sürüm",
     pt: "Versão de destino",
+    nl: "Doelversie",
     vi: "Phiên bản đích",
   },
   "Workspace version unavailable; target": {
@@ -33,6 +37,7 @@ export const TRANSLATIONS = {
     de: "Workspace-Version unbekannt; Zielversion",
     tr: "Çalışma alanı sürümü bilinmiyor; hedef",
     pt: "Versão do workspace indisponível; destino",
+    nl: "Workspaceversie onbekend; doelversie",
     vi: "Không xác định được phiên bản workspace; phiên bản đích",
   },
   "Update local workspace": {
@@ -40,6 +45,7 @@ export const TRANSLATIONS = {
     de: "Lokalen Workspace aktualisieren",
     tr: "Yerel çalışma alanını güncelle",
     pt: "Atualizar workspace local",
+    nl: "Lokale workspace bijwerken",
     vi: "Cập nhật workspace cục bộ",
   },
   "Waiting for update confirmation…": {
@@ -47,6 +53,7 @@ export const TRANSLATIONS = {
     de: "Warten auf die Update-Bestätigung…",
     tr: "Güncelleme onayı bekleniyor…",
     pt: "Aguardando confirmação da atualização…",
+    nl: "Wachten op bevestiging van de update…",
     vi: "Đang chờ xác nhận cập nhật…",
   },
   "Workspace updated. Connect to continue.": {
@@ -54,6 +61,7 @@ export const TRANSLATIONS = {
     de: "Workspace aktualisiert. Verbinden Sie sich, um fortzufahren.",
     tr: "Çalışma alanı güncellendi. Devam etmek için bağlanın.",
     pt: "Workspace atualizado. Conecte-se para continuar.",
+    nl: "Workspace bijgewerkt. Verbind om door te gaan.",
     vi: "Đã cập nhật workspace. Hãy kết nối để tiếp tục.",
   },
   "Workspace update cancelled.": {
@@ -61,6 +69,7 @@ export const TRANSLATIONS = {
     de: "Workspace-Update abgebrochen.",
     tr: "Çalışma alanı güncellemesi iptal edildi.",
     pt: "Atualização do workspace cancelada.",
+    nl: "Workspace-update geannuleerd.",
     vi: "Đã hủy cập nhật workspace.",
   },
   "Workspace update failed. Resolve the error and retry.": {
@@ -68,6 +77,7 @@ export const TRANSLATIONS = {
     de: "Workspace-Update fehlgeschlagen. Beheben Sie den Fehler und versuchen Sie es erneut.",
     tr: "Çalışma alanı güncellenemedi. Hatayı giderip yeniden deneyin.",
     pt: "A atualização do workspace falhou. Corrija o erro e tente novamente.",
+    nl: "Workspace-update mislukt. Los de fout op en probeer opnieuw.",
     vi: "Cập nhật workspace không thành công. Hãy xử lý lỗi rồi thử lại.",
   },
   "Downloading workspace images…": {
@@ -75,6 +85,7 @@ export const TRANSLATIONS = {
     de: "Workspace-Images werden heruntergeladen…",
     tr: "Çalışma alanı imajları indiriliyor…",
     pt: "Baixando imagens do workspace…",
+    nl: "Workspace-images downloaden…",
     vi: "Đang tải các image của workspace…",
   },
   "Backing up the database, files and keys…": {
@@ -82,6 +93,7 @@ export const TRANSLATIONS = {
     de: "Datenbank, Dateien und Schlüssel werden gesichert…",
     tr: "Veritabanı, dosyalar ve anahtarlar yedekleniyor…",
     pt: "Criando backup do banco de dados, arquivos e chaves…",
+    nl: "Back-up maken van de database, bestanden en sleutels…",
     vi: "Đang sao lưu cơ sở dữ liệu, tệp và khóa…",
   },
   "Restarting the workspace and checking health…": {
@@ -89,6 +101,7 @@ export const TRANSLATIONS = {
     de: "Workspace wird neu gestartet und geprüft…",
     tr: "Çalışma alanı yeniden başlatılıyor ve durumu denetleniyor…",
     pt: "Reiniciando o workspace e verificando integridade…",
+    nl: "De workspace herstarten en de status controleren…",
     vi: "Đang khởi động lại workspace và kiểm tra tình trạng…",
   },
 
@@ -97,6 +110,7 @@ export const TRANSLATIONS = {
     de: "Willkommen bei AgenticOS",
     tr: "AgenticOS’a hoş geldiniz",
     pt: "Bem-vindo ao AgenticOS",
+    nl: "Welkom bij AgenticOS",
     vi: "Chào mừng đến với AgenticOS",
   },
   "Your agents, a click away: on your desktop, in the menu bar, on a shortcut.":
@@ -105,6 +119,7 @@ export const TRANSLATIONS = {
       de: "Ihre Agenten sind nur einen Klick entfernt: auf dem Desktop, in der Menüleiste und per Tastenkürzel.",
       tr: "Ajanlarınız masaüstünde, menü çubuğunda ve kısayolla elinizin altında.",
       pt: "Seus agentes a um clique de distância: na sua área de trabalho, na barra de menus, em um atalho.",
+      nl: "Je agents, één klik verwijderd: op je bureaublad, in de menubalk, via een sneltoets.",
       vi: "Agent của bạn chỉ cách một cú nhấp: trên màn hình, trên thanh menu, bằng một phím tắt.",
     },
   "Get started": {
@@ -112,6 +127,7 @@ export const TRANSLATIONS = {
     de: "Erste Schritte",
     tr: "Başlayın",
     pt: "Começar",
+    nl: "Aan de slag",
     vi: "Bắt đầu",
   },
   "Make this computer ready": {
@@ -119,6 +135,7 @@ export const TRANSLATIONS = {
     de: "Diesen Computer vorbereiten",
     tr: "Bu bilgisayarı hazırlayın",
     pt: "Prepare este computador",
+    nl: "Deze computer klaarmaken",
     vi: "Chuẩn bị máy tính này",
   },
   "Optional permissions for desktop features. You can skip them and enable them later in System Settings.":
@@ -127,6 +144,7 @@ export const TRANSLATIONS = {
       de: "Optionale Berechtigungen für Desktopfunktionen. Sie können sie überspringen und später in den Systemeinstellungen aktivieren.",
       tr: "Masaüstü özellikleri için isteğe bağlı izinler. Bunları atlayıp daha sonra sistem ayarlarından açabilirsiniz.",
       pt: "Permissões opcionais para recursos de desktop. Você pode ignorá-las e ativá-las mais tarde nos Ajustes do Sistema.",
+      nl: "Optionele rechten voor desktopfuncties. Je kunt ze overslaan en later inschakelen in Systeeminstellingen.",
       vi: "Các quyền không bắt buộc cho tính năng trên máy tính. Bạn có thể bỏ qua và bật sau trong Cài đặt hệ thống.",
     },
   "Screen recording": {
@@ -134,6 +152,7 @@ export const TRANSLATIONS = {
     de: "Bildschirmaufnahme",
     tr: "Ekran kaydı",
     pt: "Gravação de tela",
+    nl: "Schermopname",
     vi: "Ghi màn hình",
   },
   "Attach a selected screenshot to a chat. Nothing is captured during setup.": {
@@ -141,6 +160,7 @@ export const TRANSLATIONS = {
     de: "Fügen Sie einen ausgewählten Screenshot zum Chat hinzu. Während der Einrichtung wird nichts aufgenommen.",
     tr: "Seçili ekran görüntüsünü sohbete ekleyin. Kurulum sırasında hiçbir şey kaydedilmez.",
     pt: "Anexe uma captura de tela selecionada a um chat. Nada é capturado durante a configuração.",
+    nl: "Voeg een geselecteerde schermafbeelding toe aan een chat. Tijdens het instellen wordt niets vastgelegd.",
     vi: "Đính kèm ảnh chụp màn hình đã chọn vào cuộc trò chuyện. Không có gì bị chụp trong lúc cài đặt.",
   },
   "Checking…": {
@@ -148,6 +168,7 @@ export const TRANSLATIONS = {
     de: "Wird geprüft…",
     tr: "Kontrol ediliyor…",
     pt: "Verificando…",
+    nl: "Controleren…",
     vi: "Đang kiểm tra…",
   },
   "Open settings": {
@@ -155,12 +176,15 @@ export const TRANSLATIONS = {
     de: "Einstellungen öffnen",
     tr: "Ayarları açın",
     pt: "Abrir configurações",
+    nl: "Instellingen openen",
     vi: "Mở cài đặt",
   },
   Accessibility: {
+    pt: "Acessibilidade",
     pl: "Dostępność",
     de: "Bedienungshilfen",
     tr: "Erişilebilirlik",
+    nl: "Toegankelijkheid",
     vi: "Trợ năng",
   },
   "Use selected text in Quick Ask and let an approved agent control the mouse and keyboard.":
@@ -169,12 +193,15 @@ export const TRANSLATIONS = {
       de: "Nutzen Sie markierten Text in Quick Ask und erlauben Sie einem genehmigten Agenten die Maus- und Tastatursteuerung.",
       tr: "Seçili metni Quick Ask ile kullanın ve onayladığınız ajanın fare ve klavyeyi kontrol etmesine izin verin.",
       pt: "Use o texto selecionado na Pergunta Rápida e permita que um agente aprovado controle o mouse e o teclado.",
+      nl: "Gebruik geselecteerde tekst in Quick Ask en laat een goedgekeurde agent de muis en het toetsenbord bedienen.",
       vi: "Dùng văn bản đang chọn trong Hỏi nhanh và cho phép agent đã được duyệt điều khiển chuột và bàn phím.",
     },
   Microphone: {
+    pt: "Microfone",
     pl: "Mikrofon",
     de: "Mikrofon",
     tr: "Mikrofon",
+    nl: "Microfoon",
     vi: "Micrô",
   },
   "Dictate a message and talk to an agent in a voice call. Nothing is recorded during setup.":
@@ -183,6 +210,7 @@ export const TRANSLATIONS = {
       de: "Diktieren Sie eine Nachricht und sprechen Sie mit einem Agenten. Während der Einrichtung wird nichts aufgezeichnet.",
       tr: "Mesaj dikte edin ve ajanla sesli konuşun. Kurulum sırasında kayıt yapılmaz.",
       pt: "Dite uma mensagem e converse com um agente em uma chamada de voz. Nada é gravado durante a configuração.",
+      nl: "Dicteer een bericht en praat met een agent in een spraakgesprek. Tijdens het instellen wordt niets opgenomen.",
       vi: "Đọc để soạn tin nhắn và trò chuyện với agent qua cuộc gọi thoại. Không có gì bị ghi âm trong lúc cài đặt.",
     },
   "macOS may require an app restart after enabling screen recording. Agents still ask before using your screen. Folder access is requested when you use it.":
@@ -191,18 +219,23 @@ export const TRANSLATIONS = {
       de: "Nach Aktivierung der Bildschirmaufnahme kann macOS einen Neustart verlangen. Agenten fragen weiterhin vor der Bildschirmnutzung. Ordnerzugriff wird erst bei Bedarf angefordert.",
       tr: "Ekran kaydını açtıktan sonra macOS uygulamanın yeniden başlatılmasını isteyebilir. Ajanlar ekranı kullanmadan önce yine sorar. Klasör erişimi gerektiğinde istenir.",
       pt: "O macOS pode exigir a reinicialização do aplicativo após habilitar a gravação de tela. Os agentes sempre pedirão permissão antes de usar sua tela. O acesso a pastas é solicitado quando utilizado.",
+      nl: "Na het inschakelen van schermopname kan macOS vragen om de app opnieuw te starten. Agents vragen nog steeds toestemming voordat ze je scherm gebruiken. Toegang tot mappen wordt pas gevraagd wanneer je die gebruikt.",
       vi: "macOS có thể yêu cầu khởi động lại ứng dụng sau khi bật ghi màn hình. Agent vẫn hỏi trước khi dùng màn hình của bạn. Quyền truy cập thư mục được hỏi khi bạn cần dùng.",
     },
   Back: {
+    pt: "Voltar",
     pl: "Wstecz",
     de: "Zurück",
     tr: "Geri",
+    nl: "Terug",
     vi: "Quay lại",
   },
   Continue: {
+    pt: "Continuar",
     pl: "Dalej",
     de: "Weiter",
     tr: "Devam",
+    nl: "Doorgaan",
     vi: "Tiếp tục",
   },
   "Where should AgenticOS live?": {
@@ -210,6 +243,7 @@ export const TRANSLATIONS = {
     de: "Wo soll AgenticOS laufen?",
     tr: "AgenticOS nerede çalışsın?",
     pt: "Onde o AgenticOS deve rodar?",
+    nl: "Waar moet AgenticOS draaien?",
     vi: "Bạn muốn chạy AgenticOS ở đâu?",
   },
   "You can change this later from the menu.": {
@@ -217,6 +251,7 @@ export const TRANSLATIONS = {
     de: "Sie können dies später im Menü ändern.",
     tr: "Bunu daha sonra menüden değiştirebilirsiniz.",
     pt: "Você pode alterar isso mais tarde no menu.",
+    nl: "Je kunt dit later wijzigen via het menu.",
     vi: "Bạn có thể đổi lại sau trong menu.",
   },
   "On this computer": {
@@ -224,6 +259,7 @@ export const TRANSLATIONS = {
     de: "Auf diesem Computer",
     tr: "Bu bilgisayarda",
     pt: "Neste computador",
+    nl: "Op deze computer",
     vi: "Trên máy tính này",
   },
   "Runs locally in Docker, with your own files and settings.": {
@@ -231,6 +267,7 @@ export const TRANSLATIONS = {
     de: "Ein lokaler Arbeitsbereich mit Ihren Dateien und Einstellungen. Die App bereitet die Umgebung vor.",
     tr: "Dosyalarınız ve ayarlarınızla yerel bir alan. Uygulama ortamı hazırlar.",
     pt: "Executa localmente no Docker, com seus próprios arquivos e configurações.",
+    nl: "Draait lokaal in Docker, met je eigen bestanden en instellingen.",
     vi: "Chạy cục bộ bằng Docker, với tệp và cài đặt của riêng bạn.",
   },
   "On my organization's server": {
@@ -238,6 +275,7 @@ export const TRANSLATIONS = {
     de: "Auf dem Server meiner Organisation",
     tr: "Kurumumun sunucusunda",
     pt: "No servidor da minha organização",
+    nl: "Op de server van mijn organisatie",
     vi: "Trên máy chủ của tổ chức",
   },
   "Connect to the AgenticOS your company runs and sign in with your work account.":
@@ -246,6 +284,7 @@ export const TRANSLATIONS = {
       de: "Verbinden Sie sich mit dem AgenticOS Ihrer Firma und melden Sie sich mit Ihrem Geschäftskonto an.",
       tr: "Kurumunuzun AgenticOS’una bağlanın ve iş hesabınızla oturum açın.",
       pt: "Conecte-se ao AgenticOS corporativo da sua empresa e entre com sua conta de trabalho.",
+      nl: "Verbind met de AgenticOS van je bedrijf en log in met je werkaccount.",
       vi: "Kết nối tới AgenticOS của công ty bạn và đăng nhập bằng tài khoản công việc.",
     },
   "Your organization's server": {
@@ -253,6 +292,7 @@ export const TRANSLATIONS = {
     de: "Server Ihrer Organisation",
     tr: "Kurumunuzun sunucusu",
     pt: "Servidor da sua organização",
+    nl: "De server van je organisatie",
     vi: "Máy chủ của tổ chức",
   },
   "The address you open AgenticOS at in a browser.": {
@@ -260,6 +300,7 @@ export const TRANSLATIONS = {
     de: "Die Adresse, unter der Sie AgenticOS im Browser öffnen. Fragen Sie bei Bedarf die einladende Person.",
     tr: "AgenticOS’u tarayıcıda açtığınız adres. Bilmiyorsanız sizi davet eden kişiye sorun.",
     pt: "O endereço onde você acessa o AgenticOS no navegador.",
+    nl: "Het adres waarop je AgenticOS in een browser opent.",
     vi: "Địa chỉ bạn dùng để mở AgenticOS trong trình duyệt.",
   },
   "Server address or invitation link": {
@@ -267,6 +308,7 @@ export const TRANSLATIONS = {
     de: "Serveradresse oder Einladungslink",
     tr: "Sunucu adresi veya davet bağlantısı",
     pt: "Endereço do servidor ou link de convite",
+    nl: "Serveradres of uitnodigingslink",
     vi: "Địa chỉ máy chủ hoặc liên kết mời",
   },
   "Server address": {
@@ -274,12 +316,15 @@ export const TRANSLATIONS = {
     de: "Serveradresse",
     tr: "Sunucu adresi",
     pt: "Endereço do servidor",
+    nl: "Serveradres",
     vi: "Địa chỉ máy chủ",
   },
   Connect: {
+    pt: "Conectar",
     pl: "Połącz",
     de: "Verbinden",
     tr: "Bağlan",
+    nl: "Verbinden",
     vi: "Kết nối",
   },
   "Connecting…": {
@@ -287,6 +332,7 @@ export const TRANSLATIONS = {
     de: "Verbindung wird hergestellt…",
     tr: "Bağlanıyor…",
     pt: "Conectando…",
+    nl: "Verbinden…",
     vi: "Đang kết nối…",
   },
   "AgenticOS on this computer": {
@@ -294,6 +340,7 @@ export const TRANSLATIONS = {
     de: "AgenticOS auf diesem Computer",
     tr: "Bu bilgisayarda AgenticOS",
     pt: "AgenticOS neste computador",
+    nl: "AgenticOS op deze computer",
     vi: "AgenticOS trên máy tính này",
   },
   "A local workspace, managed from your menu bar.": {
@@ -301,6 +348,7 @@ export const TRANSLATIONS = {
     de: "Ein lokaler Arbeitsbereich, verwaltet über die Menüleiste.",
     tr: "Menü çubuğunuzdan yönetilen yerel çalışma alanı.",
     pt: "Um workspace local, gerenciado a partir da sua barra de menus.",
+    nl: "Een lokale workspace, beheerd vanuit je menubalk.",
     vi: "Một workspace cục bộ, quản lý từ thanh menu.",
   },
   "Checking this computer": {
@@ -308,6 +356,7 @@ export const TRANSLATIONS = {
     de: "Computer wird geprüft",
     tr: "Bilgisayar kontrol ediliyor",
     pt: "Verificando este computador",
+    nl: "Deze computer controleren",
     vi: "Đang kiểm tra máy tính này",
   },
   "Checking your local workspace…": {
@@ -315,6 +364,7 @@ export const TRANSLATIONS = {
     de: "Lokaler Arbeitsbereich wird geprüft…",
     tr: "Yerel alan kontrol ediliyor…",
     pt: "Verificando seu workspace local…",
+    nl: "Je lokale workspace controleren…",
     vi: "Đang kiểm tra workspace cục bộ…",
   },
   "Set up this computer": {
@@ -322,6 +372,7 @@ export const TRANSLATIONS = {
     de: "Computer einrichten",
     tr: "Bilgisayarı hazırlayın",
     pt: "Configurar este computador",
+    nl: "Deze computer instellen",
     vi: "Cài đặt máy tính này",
   },
   "Start workspace": {
@@ -329,6 +380,7 @@ export const TRANSLATIONS = {
     de: "Arbeitsbereich starten",
     tr: "Alanı başlatın",
     pt: "Iniciar workspace",
+    nl: "Workspace starten",
     vi: "Khởi động workspace",
   },
   "Check again": {
@@ -336,6 +388,7 @@ export const TRANSLATIONS = {
     de: "Erneut prüfen",
     tr: "Yeniden kontrol edin",
     pt: "Verificar novamente",
+    nl: "Opnieuw controleren",
     vi: "Kiểm tra lại",
   },
   "New instance": {
@@ -343,6 +396,7 @@ export const TRANSLATIONS = {
     de: "Neuer Arbeitsbereich",
     tr: "Yeni alan",
     pt: "Nova instância",
+    nl: "Nieuwe instantie",
     vi: "Phiên bản cài đặt mới",
   },
   "Connect and continue": {
@@ -350,12 +404,15 @@ export const TRANSLATIONS = {
     de: "Verbinden und fortfahren",
     tr: "Bağlanıp devam edin",
     pt: "Conectar e continuar",
+    nl: "Verbinden en doorgaan",
     vi: "Kết nối và tiếp tục",
   },
   Workspace: {
+    pt: "Workspace",
     pl: "Przestrzeń",
     de: "Arbeitsbereich",
     tr: "Çalışma alanı",
+    nl: "Workspace",
     vi: "Workspace",
   },
   "Workspace name": {
@@ -363,12 +420,15 @@ export const TRANSLATIONS = {
     de: "Name des Arbeitsbereichs",
     tr: "Alan adı",
     pt: "Nome do workspace",
+    nl: "Naam van de workspace",
     vi: "Tên workspace",
   },
   Organization: {
+    pt: "Organização",
     pl: "Organizacja",
     de: "Organisation",
     tr: "Kurum",
+    nl: "Organisatie",
     vi: "Tổ chức",
   },
   "Owner account": {
@@ -376,6 +436,7 @@ export const TRANSLATIONS = {
     de: "Eigentümerkonto",
     tr: "Sahip hesabı",
     pt: "Conta do proprietário",
+    nl: "Eigenaarsaccount",
     vi: "Tài khoản chủ sở hữu",
   },
   "Your email": {
@@ -383,12 +444,15 @@ export const TRANSLATIONS = {
     de: "Ihre E-Mail-Adresse",
     tr: "E-posta adresiniz",
     pt: "Seu e-mail",
+    nl: "Je e-mailadres",
     vi: "Email của bạn",
   },
   Password: {
+    pt: "Senha",
     pl: "Hasło",
     de: "Passwort",
     tr: "Parola",
+    nl: "Wachtwoord",
     vi: "Mật khẩu",
   },
   "AI provider": {
@@ -396,12 +460,15 @@ export const TRANSLATIONS = {
     de: "KI-Anbieter",
     tr: "Yapay zekâ sağlayıcısı",
     pt: "Provedor de IA",
+    nl: "AI-provider",
     vi: "Provider AI",
   },
   Provider: {
+    pt: "Provedor",
     pl: "Dostawca",
     de: "Anbieter",
     tr: "Sağlayıcı",
+    nl: "Provider",
     vi: "Provider",
   },
   "API key": {
@@ -409,12 +476,15 @@ export const TRANSLATIONS = {
     de: "API-Schlüssel",
     tr: "API anahtarı",
     pt: "Chave de API",
+    nl: "API-sleutel",
     vi: "Khóa API",
   },
   optional: {
+    pt: "opcional",
     pl: "opcjonalnie",
     de: "optional",
     tr: "isteğe bağlı",
+    nl: "optioneel",
     vi: "không bắt buộc",
   },
   "A key is needed for agent responses. You can add it later in AI providers.":
@@ -423,6 +493,7 @@ export const TRANSLATIONS = {
       de: "Ein API-Schlüssel ermöglicht KI-Antworten. Sie können ihn später hinzufügen und zuerst Beispiele ansehen. Ein KI-App-Abonnement umfasst nicht automatisch die API.",
       tr: "API anahtarı yapay zekâ yanıtlarını etkinleştirir. Daha sonra ekleyip önce örnekleri görebilirsiniz. Bir yapay zekâ uygulaması aboneliği API’yi kapsamayabilir.",
       pt: "Uma chave é necessária para as respostas do agente. Você pode adicioná-la mais tarde em Provedores de IA.",
+      nl: "Agents hebben een sleutel nodig om te antwoorden. Je kunt die later toevoegen bij AI-providers.",
       vi: "Cần có khóa để agent trả lời. Bạn có thể thêm sau trong mục Provider AI.",
     },
   "Separate data and login. Keys are stored in this instance’s vault.": {
@@ -430,12 +501,15 @@ export const TRANSLATIONS = {
     de: "Getrennte Daten und Anmeldung. Schlüssel werden im Tresor dieses Arbeitsbereichs gespeichert.",
     tr: "Veriler ve oturum ayrıdır. Anahtarlar bu alanın kasasında saklanır.",
     pt: "Dados e login separados. As chaves são armazenadas no cofre desta instância.",
+    nl: "Aparte gegevens en login. Sleutels worden bewaard in de Vault van deze instantie.",
     vi: "Dữ liệu và đăng nhập riêng biệt. Khóa được lưu trong vault của phiên bản cài đặt này.",
   },
   Cancel: {
+    pt: "Cancelar",
     pl: "Anuluj",
     de: "Abbrechen",
     tr: "İptal",
+    nl: "Annuleren",
     vi: "Hủy",
   },
   "Create instance": {
@@ -443,6 +517,7 @@ export const TRANSLATIONS = {
     de: "Arbeitsbereich erstellen",
     tr: "Alan oluşturun",
     pt: "Criar instância",
+    nl: "Instantie aanmaken",
     vi: "Tạo phiên bản cài đặt",
   },
   "Setting up AgenticOS": {
@@ -450,6 +525,7 @@ export const TRANSLATIONS = {
     de: "AgenticOS wird eingerichtet",
     tr: "AgenticOS kuruluyor",
     pt: "Configurando o AgenticOS",
+    nl: "AgenticOS instellen",
     vi: "Đang cài đặt AgenticOS",
   },
   "The first download takes a few minutes. You can leave this window open.": {
@@ -457,12 +533,15 @@ export const TRANSLATIONS = {
     de: "Der erste Download dauert einige Minuten. Sie können das Fenster geöffnet lassen und die Einrichtung nach einer Unterbrechung fortsetzen.",
     tr: "İlk indirme birkaç dakika sürer. Pencereyi açık bırakabilirsiniz. Kesinti sonrası kuruluma devam edebilirsiniz.",
     pt: "O primeiro download leva alguns minutos. Você pode deixar esta janela aberta.",
+    nl: "De eerste download duurt enkele minuten. Je kunt dit venster open laten.",
     vi: "Lần tải đầu tiên mất vài phút. Bạn có thể để cửa sổ này mở.",
   },
   Preparing: {
+    pt: "Preparando",
     pl: "Przygotowuję",
     de: "Wird vorbereitet",
     tr: "Hazırlanıyor",
+    nl: "Voorbereiden",
     vi: "Đang chuẩn bị",
   },
   "Downloading AgenticOS": {
@@ -470,12 +549,15 @@ export const TRANSLATIONS = {
     de: "AgenticOS wird heruntergeladen",
     tr: "AgenticOS indiriliyor",
     pt: "Baixando o AgenticOS",
+    nl: "AgenticOS downloaden",
     vi: "Đang tải AgenticOS",
   },
   Starting: {
+    pt: "Iniciando",
     pl: "Uruchamiam",
     de: "Wird gestartet",
     tr: "Başlatılıyor",
+    nl: "Starten",
     vi: "Đang khởi động",
   },
   "Creating your organization": {
@@ -483,12 +565,15 @@ export const TRANSLATIONS = {
     de: "Arbeitsbereich wird erstellt",
     tr: "Alanınız oluşturuluyor",
     pt: "Criando sua organização",
+    nl: "Je organisatie aanmaken",
     vi: "Đang tạo tổ chức của bạn",
   },
   Retry: {
+    pt: "Tentar novamente",
     pl: "Ponów",
     de: "Erneut versuchen",
     tr: "Yeniden deneyin",
+    nl: "Opnieuw proberen",
     vi: "Thử lại",
   },
   "Preparing AgenticOS…": {
@@ -496,12 +581,15 @@ export const TRANSLATIONS = {
     de: "AgenticOS wird vorbereitet…",
     tr: "AgenticOS hazırlanıyor…",
     pt: "Preparando o AgenticOS…",
+    nl: "AgenticOS voorbereiden…",
     vi: "Đang chuẩn bị AgenticOS…",
   },
   Allowed: {
+    pt: "Permitido",
     pl: "Dozwolone",
     de: "Erlaubt",
     tr: "İzin verildi",
+    nl: "Toegestaan",
     vi: "Đã cho phép",
   },
   "Not enabled": {
@@ -509,12 +597,15 @@ export const TRANSLATIONS = {
     de: "Nicht aktiviert",
     tr: "Etkin değil",
     pt: "Não habilitado",
+    nl: "Niet ingeschakeld",
     vi: "Chưa bật",
   },
   Allow: {
+    pt: "Permitir",
     pl: "Zezwól",
     de: "Erlauben",
     tr: "İzin ver",
+    nl: "Toestaan",
     vi: "Cho phép",
   },
   "Advanced workspace settings": {
@@ -522,6 +613,7 @@ export const TRANSLATIONS = {
     de: "Erweiterte Arbeitsbereichseinstellungen",
     tr: "Gelişmiş alan ayarları",
     pt: "Configurações avançadas do workspace",
+    nl: "Geavanceerde workspace-instellingen",
     vi: "Cài đặt workspace nâng cao",
   },
   "Local workspace does not mean local AI. Material sent to a remote model leaves this computer.":
@@ -530,6 +622,7 @@ export const TRANSLATIONS = {
       de: "Ein lokaler Arbeitsbereich bedeutet keine lokale KI. Material für ein entferntes Modell verlässt diesen Computer.",
       tr: "Yerel alan, yerel yapay zekâ anlamına gelmez. Uzak modele gönderilen içerik bu bilgisayardan çıkar.",
       pt: "Workspace local não significa IA local. Materiais enviados a um modelo remoto saem deste computador.",
+      nl: "Een lokale workspace betekent geen lokale AI. Wat je naar een extern model stuurt, verlaat deze computer.",
       vi: "Workspace cục bộ không có nghĩa là AI chạy cục bộ. Dữ liệu gửi tới model từ xa sẽ rời khỏi máy tính này.",
     },
   "Restore your workspace": {
@@ -537,6 +630,7 @@ export const TRANSLATIONS = {
     de: "Arbeitsbereich wiederherstellen",
     tr: "Alanınıza erişimi geri yükleyin",
     pt: "Restaurar seu workspace",
+    nl: "Je workspace herstellen",
     vi: "Khôi phục workspace của bạn",
   },
   "Retry the connection before creating another workspace. A failed connection does not delete your data.":
@@ -545,6 +639,7 @@ export const TRANSLATIONS = {
       de: "Versuchen Sie die Verbindung erneut, bevor Sie einen weiteren Arbeitsbereich erstellen. Ein Verbindungsfehler löscht Ihre Daten nicht.",
       tr: "Yeni alan oluşturmadan önce bağlantıyı yeniden deneyin. Bağlantı hatası verilerinizi silmez.",
       pt: "Tente a conexão novamente antes de criar outro workspace. Uma falha de conexão não apaga seus dados.",
+      nl: "Probeer de verbinding opnieuw voordat je een andere workspace aanmaakt. Een mislukte verbinding verwijdert je gegevens niet.",
       vi: "Hãy thử kết nối lại trước khi tạo workspace khác. Kết nối thất bại không xóa dữ liệu của bạn.",
     },
   "At least 8 characters": {
@@ -552,6 +647,7 @@ export const TRANSLATIONS = {
     de: "Mindestens 8 Zeichen",
     tr: "En az 8 karakter",
     pt: "Pelo menos 8 caracteres",
+    nl: "Minstens 8 tekens",
     vi: "Ít nhất 8 ký tự",
   },
   "Add now or later": {
@@ -559,6 +655,7 @@ export const TRANSLATIONS = {
     de: "Jetzt oder später hinzufügen",
     tr: "Şimdi veya sonra ekleyin",
     pt: "Adicionar agora ou depois",
+    nl: "Nu of later toevoegen",
     vi: "Thêm ngay hoặc để sau",
   },
   "Work or Personal": {
@@ -566,18 +663,23 @@ export const TRANSLATIONS = {
     de: "Arbeit oder Privat",
     tr: "İş veya Kişisel",
     pt: "Trabalho ou Pessoal",
+    nl: "Werk of Persoonlijk",
     vi: "Công việc hoặc Cá nhân",
   },
   Language: {
+    pt: "Idioma",
     pl: "Język",
     de: "Sprache",
     tr: "Dil",
+    nl: "Taal",
     vi: "Ngôn ngữ",
   },
   Details: {
+    pt: "Detalhes",
     pl: "Szczegóły",
     de: "Details",
     tr: "Ayrıntılar",
+    nl: "Details",
     vi: "Chi tiết",
   },
   "Prepare this computer": {
@@ -585,6 +687,7 @@ export const TRANSLATIONS = {
     de: "Diesen Computer vorbereiten",
     tr: "Bu bilgisayarı hazırlayın",
     pt: "Preparar este computador",
+    nl: "Deze computer voorbereiden",
     vi: "Chuẩn bị máy tính này",
   },
   "AgenticOS will install what it needs to run on this computer. Approve any system prompts that appear.":
@@ -593,6 +696,7 @@ export const TRANSLATIONS = {
       de: "AgenticOS installiert die benötigten Komponenten. Bestätigen Sie gegebenenfalls Systemabfragen.",
       tr: "AgenticOS gerekli bileşenleri yükler. Sistem onay isterse onaylayın.",
       pt: "O AgenticOS instalará o que precisa para rodar neste computador. Aprove as solicitações do sistema que surgirem.",
+      nl: "AgenticOS installeert wat het nodig heeft om op deze computer te draaien. Keur de systeemmeldingen goed die verschijnen.",
       vi: "AgenticOS sẽ cài những gì cần để chạy trên máy tính này. Hãy chấp thuận các hộp thoại hệ thống hiện ra.",
     },
   "Start your local workspace": {
@@ -600,6 +704,7 @@ export const TRANSLATIONS = {
     de: "Lokalen Arbeitsbereich starten",
     tr: "Yerel alanı başlatın",
     pt: "Iniciar seu workspace local",
+    nl: "Je lokale workspace starten",
     vi: "Khởi động workspace cục bộ",
   },
   "AgenticOS will start everything it needs for you.": {
@@ -607,6 +712,7 @@ export const TRANSLATIONS = {
     de: "AgenticOS startet die benötigten Dienste.",
     tr: "AgenticOS gerekli hizmetleri başlatır.",
     pt: "O AgenticOS iniciará tudo o que precisa para você.",
+    nl: "AgenticOS start alles wat het nodig heeft.",
     vi: "AgenticOS sẽ tự khởi động mọi thứ cần thiết.",
   },
   "Your local workspace is ready": {
@@ -614,6 +720,7 @@ export const TRANSLATIONS = {
     de: "Ihr lokaler Arbeitsbereich ist bereit",
     tr: "Yerel alanınız hazır",
     pt: "Seu workspace local está pronto",
+    nl: "Je lokale workspace is klaar",
     vi: "Workspace cục bộ đã sẵn sàng",
   },
   "AgenticOS is running on this computer. Connect to sign in and finish setting up desktop features.":
@@ -622,6 +729,7 @@ export const TRANSLATIONS = {
       de: "AgenticOS läuft auf diesem Computer. Verbinden Sie sich für Ihre erste Aufgabe.",
       tr: "AgenticOS bu bilgisayarda çalışıyor. İlk göreviniz için bağlanın.",
       pt: "O AgenticOS está rodando neste computador. Conecte-se para fazer login e finalizar a configuração dos recursos de desktop.",
+      nl: "AgenticOS draait op deze computer. Verbind om in te loggen en de desktopfuncties verder in te stellen.",
       vi: "AgenticOS đang chạy trên máy tính này. Hãy kết nối để đăng nhập và hoàn tất cài đặt tính năng trên máy tính.",
     },
   "Ready to create your workspace": {
@@ -629,6 +737,7 @@ export const TRANSLATIONS = {
     de: "Bereit zum Erstellen Ihres Arbeitsbereichs",
     tr: "Alanınız oluşturulmaya hazır",
     pt: "Pronto para criar seu workspace",
+    nl: "Klaar om je workspace aan te maken",
     vi: "Sẵn sàng tạo workspace",
   },
   "Create an instance for your organization and choose its owner account.": {
@@ -636,6 +745,7 @@ export const TRANSLATIONS = {
     de: "Erstellen Sie einen Arbeitsbereich und sein Eigentümerkonto.",
     tr: "Bir alan ve sahip hesabı oluşturun.",
     pt: "Crie uma instância para sua organização e escolha a conta do proprietário.",
+    nl: "Maak een instantie aan voor je organisatie en kies het eigenaarsaccount.",
     vi: "Tạo một phiên bản cài đặt cho tổ chức và chọn tài khoản chủ sở hữu.",
   },
   "Finish setting up your instance": {
@@ -643,6 +753,7 @@ export const TRANSLATIONS = {
     de: "Einrichtung des Arbeitsbereichs abschließen",
     tr: "Alan kurulumunu tamamlayın",
     pt: "Finalizar configuração da sua instância",
+    nl: "Het instellen van je instantie afronden",
     vi: "Hoàn tất cài đặt phiên bản",
   },
   "Create a local instance": {
@@ -650,6 +761,7 @@ export const TRANSLATIONS = {
     de: "Lokalen Arbeitsbereich erstellen",
     tr: "Yerel alan oluşturun",
     pt: "Criar uma instância local",
+    nl: "Een lokale instantie aanmaken",
     vi: "Tạo phiên bản cài đặt cục bộ",
   },
   "Your own workspace, running on this computer.": {
@@ -657,6 +769,7 @@ export const TRANSLATIONS = {
     de: "Ihr eigener Arbeitsbereich auf diesem Computer.",
     tr: "Bu bilgisayarda kendi çalışma alanınız.",
     pt: "Seu próprio workspace, rodando neste computador.",
+    nl: "Je eigen workspace, op deze computer.",
     vi: "Workspace của riêng bạn, chạy trên máy tính này.",
   },
   "Setup unfinished": {
@@ -664,18 +777,23 @@ export const TRANSLATIONS = {
     de: "Einrichtung unvollständig",
     tr: "Kurulum tamamlanmadı",
     pt: "Configuração incompleta",
+    nl: "Instellen niet afgerond",
     vi: "Chưa cài đặt xong",
   },
   Running: {
+    pt: "Em execução",
     pl: "Działa",
     de: "Läuft",
     tr: "Çalışıyor",
+    nl: "Actief",
     vi: "Đang chạy",
   },
   Stopped: {
+    pt: "Parado",
     pl: "Zatrzymana",
     de: "Gestoppt",
     tr: "Durduruldu",
+    nl: "Gestopt",
     vi: "Đã dừng",
   },
   "Finish setup": {
@@ -683,6 +801,7 @@ export const TRANSLATIONS = {
     de: "Einrichtung abschließen",
     tr: "Kurulumu tamamlayın",
     pt: "Finalizar configuração",
+    nl: "Instellen afronden",
     vi: "Hoàn tất cài đặt",
   },
   "Start and connect": {
@@ -690,6 +809,7 @@ export const TRANSLATIONS = {
     de: "Starten und verbinden",
     tr: "Başlatın ve bağlanın",
     pt: "Iniciar e conectar",
+    nl: "Starten en verbinden",
     vi: "Khởi động và kết nối",
   },
   "Looking for AgenticOS and Docker…": {
@@ -697,6 +817,7 @@ export const TRANSLATIONS = {
     de: "AgenticOS und lokale Umgebung werden geprüft…",
     tr: "AgenticOS ve yerel ortam kontrol ediliyor…",
     pt: "Procurando pelo AgenticOS e Docker…",
+    nl: "Zoeken naar AgenticOS en Docker…",
     vi: "Đang tìm AgenticOS và Docker…",
   },
   "Continue setup": {
@@ -704,6 +825,78 @@ export const TRANSLATIONS = {
     de: "Einrichtung fortsetzen",
     tr: "Kuruluma devam edin",
     pt: "Continuar configuração",
+    nl: "Verder instellen",
+  },
+  "Retry connection": {
+    pl: "Ponów połączenie",
+    de: "Verbindung erneut versuchen",
+    tr: "Bağlantıyı yeniden dene",
+    pt: "Tentar conectar novamente",
+    nl: "Verbinding opnieuw proberen",
+  },
+  "Could not check this computer": {
+    pl: "Nie udało się sprawdzić tego komputera",
+    de: "Dieser Computer konnte nicht geprüft werden",
+    tr: "Bu bilgisayar kontrol edilemedi",
+    pt: "Não foi possível verificar este computador",
+    nl: "Kon deze computer niet controleren",
+  },
+  "Preparing this computer": {
+    pl: "Przygotowuję ten komputer",
+    de: "Dieser Computer wird vorbereitet",
+    tr: "Bu bilgisayar hazırlanıyor",
+    pt: "Preparando este computador",
+    nl: "Deze computer wordt voorbereid",
+  },
+  "Starting your workspace": {
+    pl: "Uruchamiam przestrzeń roboczą",
+    de: "Ihr Arbeitsbereich wird gestartet",
+    tr: "Çalışma alanınız başlatılıyor",
+    pt: "Iniciando seu workspace",
+    nl: "Je workspace wordt gestart",
+  },
+  "Approve any system installation or first-run prompts. AgenticOS will continue automatically.":
+    {
+      pl: "Zatwierdź systemowe prośby o instalację lub pierwsze uruchomienie. AgenticOS będzie kontynuować automatycznie.",
+      de: "Bestätigen Sie die Systemabfragen zur Installation oder zum ersten Start. AgenticOS fährt automatisch fort.",
+      tr: "Sistem kurulumu veya ilk çalıştırma istemlerini onaylayın. AgenticOS otomatik olarak devam edecektir.",
+      pt: "Aprove as solicitações de instalação do sistema ou de primeira execução. O AgenticOS continuará automaticamente.",
+      nl: "Keur de systeemmeldingen voor de installatie of de eerste start goed. AgenticOS gaat daarna automatisch verder.",
+    },
+  "Complete the runtime installation, then choose Check again to continue.": {
+    pl: "Dokończ instalację środowiska, a następnie wybierz Sprawdź ponownie, aby kontynuować.",
+    de: "Schließen Sie die Installation der Laufzeitumgebung ab und wählen Sie dann Erneut prüfen, um fortzufahren.",
+    tr: "Çalışma ortamının kurulumunu tamamlayın, ardından devam etmek için Yeniden kontrol et seçeneğini seçin.",
+    pt: "Conclua a instalação do ambiente de execução e escolha Verificar novamente para continuar.",
+    nl: "Rond de installatie van de runtime af en kies daarna Opnieuw controleren om door te gaan.",
+  },
+  "Setup needs your attention": {
+    pl: "Konfiguracja wymaga Twojej uwagi",
+    de: "Die Einrichtung erfordert Ihre Aufmerksamkeit",
+    tr: "Kurulum ilginizi gerektiriyor",
+    pt: "A configuração precisa da sua atenção",
+    nl: "Het instellen heeft je aandacht nodig",
+  },
+  "Starting AgenticOS": {
+    pl: "Uruchamiam AgenticOS",
+    de: "AgenticOS wird gestartet",
+    tr: "AgenticOS başlatılıyor",
+    pt: "Iniciando o AgenticOS",
+    nl: "AgenticOS wordt gestart",
+  },
+  "Opening your saved workspace. This may take a few minutes.": {
+    pl: "Otwieram zapisaną przestrzeń roboczą. Może to potrwać kilka minut.",
+    de: "Ihr gespeicherter Arbeitsbereich wird geöffnet. Dies kann einige Minuten dauern.",
+    tr: "Kaydedilmiş çalışma alanınız açılıyor. Bu işlem birkaç dakika sürebilir.",
+    pt: "Abrindo seu workspace salvo. Isso pode levar alguns minutos.",
+    nl: "Je opgeslagen workspace wordt geopend. Dit kan enkele minuten duren.",
+  },
+  "Your workspace could not start": {
+    pl: "Nie udało się uruchomić przestrzeni roboczej",
+    de: "Ihr Arbeitsbereich konnte nicht gestartet werden",
+    tr: "Çalışma alanınız başlatılamadı",
+    pt: "Não foi possível iniciar seu workspace",
+    nl: "Je workspace kon niet starten",
     vi: "Tiếp tục cài đặt",
   },
 };
